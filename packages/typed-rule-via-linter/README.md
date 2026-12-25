@@ -25,7 +25,6 @@ npm run example
     message: 'Unexpected `await` of a non-Promise (non-"Thenable") value.',
     line: 1,
     column: 7,
-    nodeType: 'CallExpression',
     messageId: 'await',
     endLine: 1,
     endColumn: 35
