@@ -34,19 +34,26 @@ const customRule = ESLintUtils.RuleCreator.withoutDocs({
 
 const linter = new Linter();
 
-linter.defineParser("@typescript-eslint/parser", parser as Linter.ParserModule);
-
-linter.defineRule("no-for-of-array", customRule as unknown as Rule.RuleModule);
-
 const results = linter.verify(
   `await console.log("Hello, world!");`,
   {
-    parser: "@typescript-eslint/parser",
-    parserOptions: {
-      EXPERIMENTAL_useProjectService: true,
+    files: ["**/*.ts"],
+    languageOptions: {
+      parser: parser as Linter.Parser,
+      parserOptions: {
+        projectService: true,
+        tsconfigRootDir: import.meta.dirname,
+      },
+    },
+    plugins: {
+      example: {
+        rules: {
+          "no-for-of-array": customRule as unknown as Rule.RuleModule,
+        },
+      },
     },
     rules: {
-      "no-for-of-array": "error",
+      "example/no-for-of-array": "error",
     },
   },
   "index.ts"

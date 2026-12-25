@@ -15,12 +15,12 @@ npm run example
 ```
 
 ```plaintext
-> typescript-estree-standalone@0.0.0 example
+> typed-rule-via-linter@0.0.0 example
 > tsx index.ts
 
 [
   {
-    ruleId: 'no-for-of-array',
+    ruleId: 'example/no-for-of-array',
     severity: 2,
     message: 'Unexpected `await` of a non-Promise (non-"Thenable") value.',
     line: 1,
