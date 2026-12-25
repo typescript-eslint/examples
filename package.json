@@ -10,5 +10,9 @@
     "packages/*"
   ],
   "private": true,
+  "scripts": {
+    "readmes:check": "node scripts/validate-readmes.mjs",
+    "readmes:update": "node scripts/validate-readmes.mjs --update"
+  },
   "packageManager": "yarn@4.0.2"
 }

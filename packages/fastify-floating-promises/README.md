@@ -17,6 +17,11 @@ npm i
 npm run lint
 ```
 
+```plaintext
+> fastify-floating-promises@0.0.0 lint
+> eslint .
+```
+
 There should be no lint reports.
 
 If you enable `checkThenables` in `eslint.config.js`, then there will be reports on `response.header` and `fastify.register`:
