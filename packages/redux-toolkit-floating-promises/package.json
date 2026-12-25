@@ -10,13 +10,13 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^22.10.7",
-    "eslint": "^9.16.0",
-    "typescript": "^5.7.2",
-    "typescript-eslint": "^8.18.0"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.5.0"
+    "@reduxjs/toolkit": "^2.17.0"
   },
   "scripts": {
     "lint": "eslint .",

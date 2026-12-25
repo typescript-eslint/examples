@@ -16,5 +16,6 @@ Various examples of working with typescript-eslint. 📝
 | [`flat-config-typed-tsrs`](./packages/flat-config-typed-tsrs)                           | Linting TypeScript code with type information from tsrs. _(experimental)_                                   |
 | [`flat-config-untyped`](./packages/flat-config-untyped)                                 | Linting TypeScript code without type information.                                                           |
 | [`node-test-floating-promises`](./packages/node-test-floating-promises)                 | Using `node:test` along with the `@typescript-eslint/no-floating-promises` `allowForKnownSafeCalls` option. |
+| [`redux-toolkit-floating-promises`](./packages/redux-toolkit-floating-promises)         | Using Redux Toolkit with the `@typescript-eslint/no-floating-promises` `allowForKnownSafePromises` option.  |
 | [`typed-rule-via-linter`](./packages/typed-rule-via-linter)                             | Running a single typed rule via ESLint's `Linter` class.                                                    |
 | [`typescript-estree-standalone`](./packages/typescript-estree-standalone)               | Using the `@typescript-eslint/estree` package to generate an AST standalone (without ESLint).               |
