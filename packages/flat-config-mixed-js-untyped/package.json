@@ -1,0 +1,22 @@
+{
+  "name": "flat-config-mixed-js-untyped",
+  "version": "0.0.0",
+  "description": "Example of using `typescript-eslint` with type information on .ts files but not on .js files.",
+  "main": "src/index.js",
+  "repository": {
+    "directory": "packages/flat-config-mixed-js-untyped",
+    "type": "git",
+    "url": "https://github.com/typescript-eslint/typescript-eslint-examples"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.27.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.32.1"
+  },
+  "scripts": {
+    "lint": "eslint src",
+    "tsc": "tsc"
+  },
+  "type": "module"
+}
