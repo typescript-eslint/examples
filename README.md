@@ -7,6 +7,9 @@ Various examples of working with typescript-eslint. 📝
 | [`eslint-plugin-example-typed-linting`](./examples/eslint-plugin-example-typed-linting) | ESLint plugin showing typed linting with `@typescript-eslint/utils`.                                        |
 | [`fastify-floating-promises`](./examples/fastify-floating-promises)                     | Using Fastify along with the `@typescript-eslint/no-floating-promises` `allowForKnownSafePromises` option.  |
 | [`flat-config-disable-type-checked`](./examples/flat-config-disable-type-checked)       | Linting TypeScript code with type information, disabling typed rules on `*.js` files.                       |
+| [`flat-config-mixed-js-typed`](./packages/flat-config-mixed-js-typed)                   | Linting JavaScript and TypeScript code with type information from one `tsconfig.json`.                      |
+| [`flat-config-mixed-js-typed-jsconfig`](./packages/flat-config-mixed-js-typed-jsconfig) | Linting JavaScript code with type information from a `jsconfig.json`, alongside TypeScript code.            |
+| [`flat-config-mixed-js-untyped`](./packages/flat-config-mixed-js-untyped)               | Linting TypeScript code with type information and JavaScript code without it.                               |
 | [`flat-config-typed`](./examples/flat-config-typed)                                     | Linting TypeScript code with type information using Project Service.                                        |
 | [`flat-config-typed-tsconfig`](./examples/flat-config-typed-tsconfig)                   | Linting TypeScript code with type information and a `tsconfig.eslint.json`.                                 |
 | [`flat-config-untyped`](./examples/flat-config-untyped)                                 | Linting TypeScript code without type information.                                                           |
