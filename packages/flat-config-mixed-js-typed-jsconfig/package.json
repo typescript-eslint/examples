@@ -1,0 +1,23 @@
+{
+  "name": "flat-config-mixed-js-typed-jsconfig",
+  "version": "0.0.0",
+  "description": "Example of using `typescript-eslint` with type information on .js files from a `jsconfig.json` and .ts files from a `tsconfig.json`.",
+  "main": "src/index.js",
+  "repository": {
+    "directory": "packages/flat-config-mixed-js-typed-jsconfig",
+    "type": "git",
+    "url": "https://github.com/typescript-eslint/typescript-eslint-examples"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
+  },
+  "scripts": {
+    "lint": "eslint src",
+    "tsc": "tsc && tsc -p jsconfig.json"
+  },
+  "type": "module"
+}

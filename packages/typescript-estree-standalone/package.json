@@ -10,16 +10,17 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@typescript-eslint/typescript-estree": "^8.32.1",
-    "ts-api-utils": "^2.1.0",
-    "typescript": "^5.8.3"
+    "@typescript-eslint/typescript-estree": "^8.77.0",
+    "ts-api-utils": "^2.5.0",
+    "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "@types/node": "^22.15.21",
-    "tsx": "^4.19.4"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16"
   },
   "scripts": {
-    "example": "tsx index.ts"
+    "example": "tsx index.ts",
+    "tsc": "tsc"
   },
   "type": "module"
 }

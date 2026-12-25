@@ -21,4 +21,6 @@ npm run lint
 
 ~/typescript-eslint-examples/packages/flat-config-typed/src/index.ts
   8:5  error  Unexpected `await` of a non-Promise (non-"Thenable") value  @typescript-eslint/await-thenable
+
+✖ 1 problem (1 error, 0 warnings)
 ```
