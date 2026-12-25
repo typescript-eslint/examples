@@ -19,7 +19,8 @@
     "tsx": "^4.23.16"
   },
   "scripts": {
-    "example": "tsx index.ts"
+    "example": "tsx index.ts",
+    "tsc": "tsc"
   },
   "type": "module"
 }
