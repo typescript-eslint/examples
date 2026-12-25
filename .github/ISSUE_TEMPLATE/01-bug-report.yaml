@@ -30,6 +30,8 @@ body:
         - flat-config-disable-type-checked
         - flat-config-typed
         - flat-config-typed-tsconfig
+        - flat-config-typed-tsgo
+        - flat-config-typed-tsrs
         - flat-config-untyped
         - node-test-floating-promises
         - typed-rule-via-linter
