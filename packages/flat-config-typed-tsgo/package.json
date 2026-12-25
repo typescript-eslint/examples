@@ -1,0 +1,21 @@
+{
+  "name": "flat-config-typed-tsgo",
+  "version": "0.0.0",
+  "description": "Example of using `typescript-eslint` with type information from TypeScript 7.1 (tsgo).",
+  "repository": {
+    "directory": "packages/flat-config-typed-tsgo",
+    "type": "git",
+    "url": "https://github.com/typescript-eslint/typescript-eslint-examples"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@typescript/native": "npm:typescript@^7.1.2",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
+  },
+  "scripts": {
+    "lint": "eslint src"
+  },
+  "type": "module"
+}
