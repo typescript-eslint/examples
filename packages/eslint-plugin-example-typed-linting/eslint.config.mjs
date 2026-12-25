@@ -9,7 +9,7 @@ export default defineConfig(
         extends: [
             eslint.configs.recommended,
             tseslint.configs.recommendedTypeChecked,
-            eslintPlugin.configs['flat/recommended'],
+            eslintPlugin.configs.recommended,
         ],
         languageOptions: {
             parserOptions: {

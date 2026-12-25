@@ -1,4 +1,6 @@
-# Avoid looping over enums (`example-typed-linting/no-loop-over-enums`)
+# example-typed-linting/no-loop-over-enums
+
+📝 Avoid looping over enums.
 
 💭 This rule requires [type information](https://typescript-eslint.io/linting/typed-linting).
 

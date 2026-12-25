@@ -1,17 +1,17 @@
 {
   "dependencies": {
-    "@typescript-eslint/utils": "8.32.1"
+    "@typescript-eslint/utils": "^8.77.0"
   },
   "devDependencies": {
-    "@eslint/js": "^9.27.0",
-    "@types/node": "^22.15.21",
-    "@typescript-eslint/rule-tester": "8.32.1",
-    "eslint": "^9.27.0",
-    "eslint-doc-generator": "^2.1.2",
-    "eslint-plugin-eslint-plugin": "^6.4.0",
-    "typescript": "^5.8.3",
-    "typescript-eslint": "8.32.1",
-    "vitest": "^3.1.4"
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/rule-tester": "^8.77.0",
+    "eslint": "^10.17.0",
+    "eslint-doc-generator": "^3.7.1",
+    "eslint-plugin-eslint-plugin": "^7.6.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
   },
   "exports": {
     ".": {
@@ -24,7 +24,7 @@
     "docs": "eslint-doc-generator",
     "lint": "eslint",
     "tsc": "tsc",
-    "test": "vitest"
+    "test": "vitest --dir src"
   },
   "name": "eslint-plugin-example-typed-linting",
   "type": "commonjs",

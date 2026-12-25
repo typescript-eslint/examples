@@ -42,7 +42,6 @@ const results = linter.verify(
       parser: parser as Linter.Parser,
       parserOptions: {
         projectService: true,
-        tsconfigRootDir: import.meta.dirname,
       },
     },
     plugins: {
