@@ -25,6 +25,8 @@ npm run lint
 
 ~/typescript-eslint-examples/packages/flat-config-mixed-js-typed-jsconfig/src/index.js
   3:1  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+✖ 2 problems (2 errors, 0 warnings)
 ```
 
 If you delete `jsconfig.json`, linting `src/index.js` will instead give a parsing error that it _"was not found by the project service"_.

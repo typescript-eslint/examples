@@ -1,0 +1,36 @@
+name: '📝 Documentation'
+description: "Adding to or improving the examples' READMEs"
+title: 'Docs: <a short description of my proposal>'
+labels:
+  - 'area: documentation'
+body:
+  - type: checkboxes
+    id: preliminary-checks
+    attributes:
+      label: Before You File a Documentation Request Please Confirm You Have Done The Following...
+      options:
+        - label: I have [searched for related issues](https://github.com/typescript-eslint/examples/issues?q=is%3Aissue) and found none that match my proposal.
+          required: true
+        - label: My request is for documentation in this repository, not for [typescript-eslint.io](https://github.com/typescript-eslint/typescript-eslint/issues/new?template=05-documentation-request.yml).
+          required: true
+        - label: If I used AI assistance to prepare this issue, I have reviewed and followed the [AI Contribution Policy](https://typescript-eslint.io/contributing/ai-policy/).
+          required: true
+  - type: textarea
+    id: suggested-changes
+    attributes:
+      label: Suggested Changes
+      description: What would you like to see happen in the docs?
+    validations:
+      required: true
+  - type: textarea
+    id: affected-files
+    attributes:
+      label: Affected File(s)
+      description: Which README.md(s) or other file(s) should change?
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Info
+      description: Any additional info you'd like to provide.

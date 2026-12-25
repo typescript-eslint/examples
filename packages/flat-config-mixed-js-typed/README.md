@@ -28,6 +28,8 @@ npm run lint
 
 ~/typescript-eslint-examples/packages/flat-config-mixed-js-typed/src/legacy.js
   5:1  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+✖ 3 problems (3 errors, 0 warnings)
 ```
 
 `src/legacy.js` has a `// @ts-nocheck` comment, so `npm run tsc` doesn't report its type errors.

@@ -15,6 +15,11 @@ npm i
 npm run lint
 ```
 
+```plaintext
+> node-test-floating-promises@0.0.0 lint
+> eslint .
+```
+
 There should be no lint reports.
 
 If you remove the `allowForKnownSafeCalls` option from `eslint.config.js`, there will be:

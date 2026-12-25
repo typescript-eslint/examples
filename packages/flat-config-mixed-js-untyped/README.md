@@ -22,6 +22,8 @@ npm run lint
 
 ~/typescript-eslint-examples/packages/flat-config-mixed-js-untyped/src/greet.ts
   8:5  error  Unexpected `await` of a non-Promise (non-"Thenable") value  @typescript-eslint/await-thenable
+
+✖ 1 problem (1 error, 0 warnings)
 ```
 
 `src/index.js` has a floating promise, but isn't reported on because `@typescript-eslint/no-floating-promises` is a typed rule.
