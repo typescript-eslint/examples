@@ -1,0 +1,64 @@
+name: '🐛 Bug With an Example'
+description: 'An issue with one of the existing examples'
+title: 'Bug: <short description of the issue>'
+labels:
+  - 'type: bug'
+body:
+  - type: checkboxes
+    id: preliminary-checks
+    attributes:
+      label: Before You File a Bug Report Please Confirm You Have Done The Following...
+      description: If any of these required steps are not taken, we may not be able to review your issue. Help us to help you!
+      options:
+        - label: I have pulled the latest `main` branch of this repository and reinstalled its dependencies, and the issue persists.
+          required: true
+        - label: I have [searched for related issues](https://github.com/typescript-eslint/examples/issues?q=is%3Aissue) and found none that matched my issue.
+          required: true
+        - label: My issue is with an example in this repository, not with [typescript-eslint itself](https://github.com/typescript-eslint/typescript-eslint/issues/new/choose).
+          required: true
+        - label: If I used AI assistance to prepare this issue, I have reviewed and followed the [AI Contribution Policy](https://typescript-eslint.io/contributing/ai-policy/).
+          required: true
+  - type: dropdown
+    id: example
+    attributes:
+      label: Relevant Example
+      description: Select the example(s) against which you want to report the bug.
+      multiple: true
+      options:
+        - eslint-plugin-example-typed-linting
+        - fastify-floating-promises
+        - flat-config-disable-type-checked
+        - flat-config-typed
+        - flat-config-typed-tsconfig
+        - flat-config-untyped
+        - node-test-floating-promises
+        - typed-rule-via-linter
+        - typescript-estree-standalone
+    validations:
+      required: true
+  - type: textarea
+    id: repro-steps
+    attributes:
+      label: Repro Steps
+      description: The steps we need to take to reproduce the bug, including any changes you made to the example.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+      description: What did you expect to happen? Please be specific here - list the exact lines and messages you expect.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Result
+      description: What actually happened? Please be specific here - list the exact lines and messages that caused errors.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Info
+      description: Any additional info you'd like to provide.

@@ -1,0 +1,38 @@
+name: '✨ New or Improved Example'
+description: 'Request a new example or a change to an existing one'
+title: 'Enhancement: <a short description of my proposal>'
+labels:
+  - enhancement
+body:
+  - type: checkboxes
+    id: preliminary-checks
+    attributes:
+      label: Before You File a Proposal Please Confirm You Have Done The Following...
+      description: If any of these required steps are not taken, we may not be able to review your issue. Help us to help you!
+      options:
+        - label: I have [searched for related issues](https://github.com/typescript-eslint/examples/issues?q=is%3Aissue) and found none that match my proposal.
+          required: true
+        - label: I have looked through the [existing examples](https://github.com/typescript-eslint/examples#readme) and found none that already cover my proposal.
+          required: true
+        - label: If I used AI assistance to prepare this issue, I have reviewed and followed the [AI Contribution Policy](https://typescript-eslint.io/contributing/ai-policy/).
+          required: true
+  - type: checkboxes
+    id: example-fits-the-brief
+    attributes:
+      label: My proposal is suitable for this project
+      options:
+        - label: I believe my proposal would be useful to the broader TypeScript community (meaning it is not a niche proposal).
+          required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Explain what the new or changed example would show and why this is useful.
+      placeholder: I'd like an example of using the foo framework with the bar rule...
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Info
+      description: Any additional info you'd like to provide, such as links to relevant documentation.
