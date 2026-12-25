@@ -34,6 +34,7 @@ body:
         - flat-config-typed-tsrs
         - flat-config-untyped
         - node-test-floating-promises
+        - redux-toolkit-floating-promises
         - typed-rule-via-linter
         - typescript-estree-standalone
     validations:

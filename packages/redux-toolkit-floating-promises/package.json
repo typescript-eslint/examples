@@ -1,0 +1,26 @@
+{
+  "name": "redux-toolkit-floating-promises",
+  "version": "0.0.0",
+  "description": "Example of using `redux-toolkit` with `@typescript-eslint/no-floating-promises`'s `allowForKnownSafePromises` option.",
+  "main": "index.ts",
+  "repository": {
+    "directory": "packages/redux-toolkit-floating-promises",
+    "type": "git",
+    "url": "https://github.com/typescript-eslint/typescript-eslint-examples"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.17.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "tsc": "tsc"
+  },
+  "type": "module"
+}
